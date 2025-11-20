@@ -10,7 +10,7 @@
 
 3. Comando: git add
    Definición: Agrega los cambios realizados en los archivos al área de preparación (staging area), listos para ser confirmados.
-   Ejemplo: git add . (este comando agrega todos los archivos modificados)
+   Ejemplo: git add 
 
 4. Comando: git commit
    Definición: Registra los cambios que están en el área de preparación de forma permanente en el historial con un mensaje descriptivo.
